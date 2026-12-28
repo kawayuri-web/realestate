@@ -1,3 +1,5 @@
+"use strict";
+
 $(function () {
     //ハンバーガーメニュー押下後の処理
     $(".hamburger").on("click", function (e) {
@@ -85,14 +87,23 @@ $(function () {
             closeModal();
         }
     });
+
+    //swiper初期化＆詳細設定
+    const swiper = new Swiper('.swiper', {
+        // Optional parameters
+        loop: true,
+        speed: 2000,
+        autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+        },
+    });
+
+    //AOS初期化
+    AOS.init({
+        duration: 1500,
+        delay: 100,
+        easing: 'ease-out',
+        once: true
+    });
 })
-//swiper初期化＆詳細設定
-const swiper = new Swiper('.swiper', {
-    // Optional parameters
-    loop: true,
-    speed: 2000,
-    autoplay: {
-        delay: 4000,
-        disableOnInteraction: false,
-    },
-});
