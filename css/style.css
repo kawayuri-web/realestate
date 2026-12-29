@@ -592,6 +592,11 @@ button {
   position: relative;
   padding: 5rem 2rem 4.2rem;
 }
+@media (max-width: 800px) {
+  .service-text-inner {
+    padding-inline: 1rem;
+  }
+}
 .service-text-inner::before {
   content: "";
   position: absolute;
@@ -985,6 +990,11 @@ button {
   padding: 4.9rem 2rem 4rem;
   padding-left: 12.5%;
 }
+@media (max-width: 870px) {
+  .company-summary-text {
+    padding-inline: 1rem;
+  }
+}
 @media (max-width: 767px) {
   .company-summary-text {
     padding: 1.8rem 2rem 1.2rem;
@@ -1059,11 +1069,11 @@ button {
   }
 }
 .contact .inner {
-  width: 80rem;
+  max-width: 80rem;
 }
 @media (max-width: 767px) {
   .contact .inner {
-    width: 31.5rem;
+    max-width: 31.5rem;
   }
 }
 .contact-contents {

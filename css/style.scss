@@ -640,6 +640,9 @@ body {
     &-inner {
         position: relative;
         padding: 5rem 2rem 4.2rem;
+        @media (max-width:800px) {
+            padding-inline: 1rem;
+        }
 
         &::before {
             content: "";
@@ -1036,6 +1039,9 @@ body {
     padding: 4.9rem 2rem 4rem;
     // padding: 4.9rem 2rem 4.2rem;
     padding-left: calc(40 / 320 * 100%);
+    @media (max-width:870px) {
+        padding-inline: 1rem;
+    }
 
     @include sp {
         padding: 1.8rem 2rem 1.2rem;
@@ -1121,10 +1127,10 @@ body {
     }
 
     .inner {
-        width: 80rem;
+        max-width: 80rem;
 
         @include sp {
-            width: 31.5rem;
+            max-width: 31.5rem;
         }
     }
 
