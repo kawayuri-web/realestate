@@ -1,1 +1,3 @@
 .DS_Store
+# VS Code SFTP接続情報（認証情報が含まれるため除外）
+.vscode/sftp.json
