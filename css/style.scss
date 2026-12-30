@@ -413,7 +413,7 @@ body {
     }
 }
 
-@media (max-width: 767px) {
+@include sp {
     .fv-content__text {
         padding-top: 1.8rem;
         // padding-top: vw(17);
